@@ -116,10 +116,8 @@
         flex-direction: column;
         align-items: center;
         text-align: center;
+        justify-content: center;
         gap: 5vh;
-        
-        padding-top: 10vh;
-
         font-family: 'Quasimodo';
     }
 
@@ -191,6 +189,6 @@
     button {
         color: #491813;
         font-family: 'Quasimodo';
-        font-size: 30px;   
+        font-size: clamp(20px, 3vw, 30px);   
     }
 </style>
