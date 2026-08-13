@@ -1,5 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
+  import Munch from '$lib/img/munch.png';
 
   let caricamentoFinito = $state(false);
 
@@ -55,6 +56,8 @@
         {:else}
 
             {#if utente.nome === ''}
+            
+        <img src="{Munch}" alt="munch">
             <div class="title">Muccikini Battle Helper</div>
             
             <div class="name-form">
@@ -120,6 +123,10 @@
         font-family: 'Quasimodo';
     }
 
+    img {
+        max-height: 50%;
+    }
+
     .title {
         font-size: clamp(1.5rem, 5vw, 3rem);
     }
@@ -151,6 +158,7 @@
         display: flex;
         flex-direction: row;
         gap: 3rem;
+        font-size: 50px;
     }
 
     .controlli button {
@@ -158,22 +166,31 @@
         border: none;
         width: 50px;
         aspect-ratio: 1;
-        background-color: rgb(0, 0, 0, .2);
+        background-color: transparent;
+        
+        font-size: 50px;
+    }
+    .controlli button:hover {
+        cursor: pointer;
     }
 
     .reset {
         border: none;   
         border-radius: 20px;
-        height: 30px;
-        width: 200px;
         background-color: rgb(0, 0, 0, .2);
+        padding: 15px 30px 15px 30px;
     }
 
     .logout {
         border: none;   
         border-radius: 20px;
-        height: 30px;
-        width: 200px;
         background-color: rgb(0, 0, 0, .2);
+        padding: 15px 30px 15px 30px;
+    }
+
+    button {
+        color: #491813;
+        font-family: 'Quasimodo';
+        font-size: 30px;   
     }
 </style>
